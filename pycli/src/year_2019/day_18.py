@@ -21,8 +21,8 @@ class Map:
 
     def process(self):
         self.visited = {self.start + _direction for _direction in DIRECTIONS}
-        for idx, diag_1 in enumerate(DIAG_DIRECTIONS):
-            start = self.start + diag_1
+        for idx, diag in enumerate(DIAG_DIRECTIONS):
+            start = self.start + diag
             node = str(idx)
             self.grid[start] = node
             self.build_tree(start, "@")
